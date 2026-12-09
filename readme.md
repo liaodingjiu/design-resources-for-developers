@@ -1439,6 +1439,7 @@ Available for MacOS, Linux, & Windows<br>
 | [QuickTiny Compress Image](https://quicktinyv2.vercel.app/compress-image)| Free, no-signup image compressor that runs entirely in the browser, no upload to a server |
 | [Resizing.app](https://resizing.app/)| Resize Your Images Online |
 | [EZGif](https://ezgif.com/)| Animated GIF maker and Image editor including Image optimization and supports WebP conversion |
+| [Photo2URL](https://photo2url.com) | Free browser-based image compressor, resizer, WebP/HEIC converter, and instant direct-link CDN hosting with no signup. |
 | [OnlinePngtools](https://onlinepngtools.com/resize-png)| Resize png for without losing transparent background. |
 | [Verexif](https://www.verexif.com/en/) | Remove meta tags in image in order to reduce image size and increase privacy security |
 | [PhotoReducer](https://photoreducer.com/)| Compress images to an exact file size (e.g. under 100 KB), resize and convert JPG, PNG, WebP, AVIF & HEIC — runs fully in the browser via WebAssembly, so photos are never uploaded |
